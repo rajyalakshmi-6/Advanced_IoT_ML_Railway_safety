@@ -1,0 +1,13 @@
+Verifying Fix...
+
+Testing Normal Image...
+file: IMG_20201114_100021.jpg
+Confidence (Score>0.5 means Defect): 0.4100
+Result: Normal Track
+PASS: Correctly identified as Normal
+
+Testing Defective Image...
+file: 131004959_171473721383413_8222187747086021011_n.jpg
+Confidence (Score>0.5 means Defect): 0.5576
+Result: CRACK DETECTED
+PASS: Correctly identified as Crack
